@@ -508,9 +508,9 @@ export const DEFAULT_SONGS = [
   {
     id: 'the-prayer',
     title: 'The Prayer',
-    subtitle: 'Céline Dion & Andrea Bocelli (Original Instrumental 4:30 · Bekah EN / Don IT)',
-    youtubeId: 'hJrnxepCysM',
-    duration: 270,
+    subtitle: 'Josh Groban & Charlotte Church (Karaoke 4:25 · Bekah EN / Don IT)',
+    youtubeId: 'AR_YZmInRDI',
+    duration: 265,
     parts: {
       A: 'Bekah (English)',
       B: 'Don (Italian)',
@@ -521,284 +521,288 @@ export const DEFAULT_SONGS = [
         type: 'cue',
         section: '전주',
         time: 0,
-        text: '전주 (Orchestra Intro) — Bekah 준비',
-        sub: '0:21 첫 소절 진입'
+        text: '전주 (Intro) — Bekah 준비',
+        sub: '0:21.5 첫 소절 진입 (Josh Groban & Charlotte Church)'
       },
-      // ==================== VERSE 1 — Bekah Solo (0:21.2 ~ 1:03.5) ====================
+      // ==================== VERSE 1 — Bekah Solo (0:21.5 ~ 1:19.0) ====================
       {
         type: 'solo',
         section: '1절 (Bekah)',
         part: 'A',
-        time: 21.2,
+        time: 21.5,
         text: 'I pray you\'ll be our eyes, and watch us where we go',
         sub: ''
       },
       {
         type: 'solo',
         part: 'A',
-        time: 29.8,
+        time: 34.5,
         text: 'And help us to be wise in times when we don\'t know',
         sub: ''
       },
       {
         type: 'solo',
         part: 'A',
-        time: 37.2,
-        text: 'Let this be our prayer, when we lose our way',
+        time: 48.0,
+        text: 'Let this be our prayer, as we go our way',
         sub: ''
       },
       {
         type: 'solo',
         part: 'A',
-        time: 49.5,
+        time: 63.5,
         text: 'Lead us to a place, guide us with your grace',
         sub: ''
       },
       {
         type: 'solo',
         part: 'A',
-        time: 56.8,
+        time: 71.8,
         text: 'To a place where we\'ll be safe',
         sub: ''
       },
-      // ==================== VERSE 2 — Don (IT) & Bekah (EN) (1:03.5 ~ 1:59.0) ====================
+      // ==================== VERSE 2 — Don (IT) & Bekah (EN) (1:19.8 ~ 2:15.5) ====================
       {
         type: 'split',
         section: '2절 (듀엣)',
-        time: 63.5,
+        time: 79.8,
         left: {
           text: 'I pray we\'ll find your light',
-          sub: '(1:07 응답)'
+          sub: '(1:23 응답)'
         },
         right: {
-          text: 'La luce che tu hai',
-          sub: '(1:03.5 먼저)'
+          text: 'La luce che tu dai',
+          sub: '(1:20 먼저)'
         }
       },
       {
         type: 'split',
-        time: 71.0,
+        time: 86.0,
         left: {
           text: 'And hold it in our hearts',
-          sub: '(1:15.5 응답)'
+          sub: '(1:29 응답)'
         },
         right: {
           text: 'Nel cuore resterà',
-          sub: '(1:11 먼저)'
+          sub: '(1:26 먼저)'
         }
       },
       {
         type: 'split',
-        time: 80.5,
+        time: 92.2,
         left: {
           text: 'When stars go out each night',
-          sub: '(1:24.5 응답)'
+          sub: '(1:35 응답)'
         },
         right: {
           text: 'A ricordarci che',
-          sub: '(1:20.5 먼저)'
+          sub: '(1:32 먼저)'
         }
       },
       {
-        type: 'solo',
-        part: 'B',
-        time: 88.5,
-        text: 'L\'eterna stella sei',
-        sub: ''
+        type: 'split',
+        time: 98.5,
+        left: {
+          text: 'Oh',
+          sub: '(1:43 응답)'
+        },
+        right: {
+          text: 'L\'eterna stella sei',
+          sub: '(1:38.5 먼저)'
+        }
       },
       {
         type: 'split',
-        time: 94.5,
+        time: 105.0,
         left: {
           text: 'Let this be our prayer',
-          sub: ''
+          sub: '(1:48 응답)'
         },
         right: {
           text: 'Nella mia preghiera',
-          sub: ''
+          sub: '(1:45 먼저)'
         }
       },
       {
         type: 'split',
-        time: 100.8,
+        time: 111.0,
         left: {
           text: 'When shadows fill our day',
-          sub: ''
+          sub: '(1:53.5 응답)'
         },
         right: {
           text: 'Quanta fede c\'è',
-          sub: ''
+          sub: '(1:51 먼저)'
+        }
+      },
+      {
+        type: 'split',
+        time: 119.0,
+        left: {
+          text: 'Guide us with your grace',
+          sub: '(2:03 응답)'
+        },
+        right: {
+          text: 'Lead us to a place',
+          sub: '(1:59 먼저)'
         }
       },
       {
         type: 'solo',
         part: 'both',
-        time: 106.8,
-        text: 'Lead us to a place, guide us with your grace',
-        sub: ''
-      },
-      {
-        type: 'solo',
-        part: 'both',
-        time: 112.8,
+        time: 127.0,
         text: 'Give us faith so we\'ll be safe',
         sub: ''
       },
-      // ==================== BRIDGE — Don Italian Solo (1:59.5 ~ 2:18.0) ====================
+      // ==================== BRIDGE — Italian Together (2:16.0 ~ 2:50.5) ====================
       {
         type: 'solo',
-        section: '브릿지 (Don)',
-        part: 'B',
-        time: 119.5,
+        section: '브릿지 (함께)',
+        part: 'both',
+        time: 136.0,
         text: 'Sogniamo un mondo senza più violenza',
         sub: ''
       },
       {
         type: 'solo',
-        part: 'B',
-        time: 123.0,
+        part: 'both',
+        time: 144.0,
         text: 'Un mondo di giustizia e di speranza',
         sub: ''
       },
       {
         type: 'solo',
-        part: 'B',
-        time: 126.5,
+        part: 'both',
+        time: 151.0,
         text: 'Ognuno dia la mano al suo vicino',
         sub: ''
       },
       {
         type: 'solo',
-        part: 'B',
-        time: 131.5,
-        text: 'Simbolo di pace, di fraternità',
+        part: 'both',
+        time: 160.0,
+        text: 'Simbolo di pace e di fraternità',
         sub: ''
       },
-      // ==================== VERSE 4 — Interwoven Duet (2:18.5 ~ 2:52.8) ====================
+      // ==================== VERSE 3 — Interwoven Duet (2:51.0 ~ 3:16.8) ====================
       {
         type: 'split',
         section: '3절 (스플릿)',
-        time: 138.5,
+        time: 171.0,
         left: {
           text: 'We ask that life be kind',
-          sub: '(2:22 응답)'
+          sub: '(2:54 응답)'
         },
         right: {
-          text: 'La forza che ci dà',
-          sub: '(2:18.5 먼저)'
+          text: 'La forza che ci dai',
+          sub: '(2:51 먼저)'
         }
       },
       {
         type: 'split',
-        time: 145.0,
+        time: 177.0,
         left: {
           text: 'And watch us from above',
-          sub: '(2:28.5 응답)'
+          sub: '(3:00 응답)'
         },
         right: {
           text: 'È il desiderio che',
-          sub: '(2:25 먼저)'
+          sub: '(2:57 먼저)'
         }
       },
       {
         type: 'split',
-        time: 151.5,
+        time: 184.0,
         left: {
           text: 'We hope each soul will find',
-          sub: '(2:35 응답)'
+          sub: '(3:07 응답)'
         },
         right: {
-          text: 'Ognuno trovi amor',
-          sub: '(2:31.5 먼저)'
+          text: 'Ognuno trovi amore',
+          sub: '(3:04 먼저)'
         }
       },
       {
         type: 'split',
-        time: 159.0,
+        time: 190.2,
         left: {
           text: 'Another soul to love',
-          sub: '(2:43 응답)'
+          sub: '(3:13 응답)'
         },
         right: {
-          text: 'Intorno e dentro sé',
-          sub: '(2:39 먼저)'
+          text: 'Intorno e dentro a sé',
+          sub: '(3:10 먼저)'
         }
       },
-      // ==================== CLIMAX — Key Change Up to Bb Major (2:52.8 ~ 3:32.5) ====================
+      // ==================== CLIMAX — Key Change Up (3:17.2 ~ 3:47.5) ====================
       {
-        type: 'split',
+        type: 'solo',
         section: '클라이맥스 (전조)',
-        time: 172.8,
-        left: {
-          text: 'Let this be our prayer',
-          sub: '(2:53 먼저)'
-        },
-        right: {
-          text: 'Let this be our prayer',
-          sub: '(2:59.5 응답)'
-        }
+        part: 'both',
+        time: 197.2,
+        text: 'Let this be our prayer',
+        sub: '3:17 함께 진입 (3:21 Bekah 에코)'
       },
       {
         type: 'split',
-        time: 185.8,
+        time: 202.5,
         left: {
           text: 'Just like every child',
-          sub: '(3:06 먼저)'
+          sub: '(3:27.5 응답)'
         },
         right: {
           text: 'Just like every child',
-          sub: '(3:12.5 응답)'
+          sub: '(3:22.5 먼저)'
         }
       },
       {
         type: 'solo',
         part: 'both',
-        time: 199.5,
-        text: 'Need to find a place, guide us with your grace',
+        time: 212.0,
+        text: 'Needs to find a place',
         sub: ''
       },
       {
         type: 'solo',
         part: 'both',
-        time: 206.0,
+        time: 216.0,
+        text: 'Guide us with your grace',
+        sub: ''
+      },
+      {
+        type: 'solo',
+        part: 'both',
+        time: 220.0,
         text: 'Give us faith so we\'ll be safe',
         sub: ''
       },
-      // ==================== ORCHESTRAL INTERLUDE (3:32.5 ~ 3:46.8) ====================
-      {
-        type: 'cue',
-        section: '간주',
-        time: 212.5,
-        text: '간주 (오보에 · 스트링) — 마지막 피날레 준비',
-        sub: '3:47 È la fede che 강하게 진입'
-      },
-      // ==================== FINALE — Italian Together (3:46.8 ~ 4:30) ====================
+      // ==================== FINALE — Italian Together (3:48.0 ~ 4:25) ====================
       {
         type: 'solo',
         section: '피날레',
         part: 'both',
-        time: 226.8,
+        time: 228.0,
         text: 'È la fede che',
         sub: ''
       },
       {
         type: 'solo',
         part: 'both',
-        time: 231.5,
+        time: 231.8,
         text: 'Hai acceso in noi',
-        sub: '3:59 짧은 브레이크(호흡)'
+        sub: ''
       },
       {
         type: 'solo',
         part: 'both',
-        time: 239.5,
+        time: 240.0,
         text: 'Sento che ci salverà',
-        sub: '4:06 오케스트라 절정 → 4:13 마무리'
+        sub: '4:21 마무리'
       },
       {
         type: 'cue',
         section: '후주',
-        time: 254.0,
+        time: 261.0,
         text: '후주 (Outro) — 천천히 마무리',
         sub: ''
       }

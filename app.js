@@ -1,6 +1,6 @@
 import { DEFAULT_SONGS } from './songs.js';
 
-const STORAGE_KEY = 'duet_prompter_songs_v6';
+const STORAGE_KEY = 'duet_prompter_songs_v7';
 const PREFS_KEY = 'duet_prompter_prefs_v1';
 
 // ==================== STATE ====================

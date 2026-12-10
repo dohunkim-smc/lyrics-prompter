@@ -1,4 +1,4 @@
-const CACHE_NAME = 'duet-prompter-v6';
+const CACHE_NAME = 'duet-prompter-v7';
 const ASSETS = [
   './',
   './index.html',
