@@ -193,7 +193,7 @@ export const DEFAULT_SONGS = [
       },
       {
         type: 'split',
-        time: 162.9,
+        time: 163.8,
         left: {
           text: 'Spirit we wait for your loving Son',
           sub: ''
@@ -231,7 +231,7 @@ export const DEFAULT_SONGS = [
           sub: ''
         },
         right: {
-          text: 'Shepherds quake at the sight',
+          text: 'All is calm, all is bright',
           sub: ''
         }
       },
@@ -243,7 +243,7 @@ export const DEFAULT_SONGS = [
           sub: ''
         },
         right: {
-          text: 'Glories stream from heaven afar',
+          text: 'Round yon Virgin Mother and Child',
           sub: ''
         }
       },
@@ -255,7 +255,7 @@ export const DEFAULT_SONGS = [
           sub: ''
         },
         right: {
-          text: 'Heavenly hosts sing Alleluia',
+          text: 'Holy Infant so tender and mild',
           sub: ''
         }
       },
@@ -267,7 +267,7 @@ export const DEFAULT_SONGS = [
           sub: ''
         },
         right: {
-          text: 'Christ the Savior is born,',
+          text: 'Sleep in heavenly peace,',
           sub: ''
         }
       },
@@ -279,7 +279,7 @@ export const DEFAULT_SONGS = [
           sub: ''
         },
         right: {
-          text: 'Christ the Savior is born.',
+          text: 'Sleep in heavenly peace.',
           sub: ''
         }
       },
@@ -413,28 +413,28 @@ export const DEFAULT_SONGS = [
         section: '2절',
         part: 'both',
         time: 147.5,
-        text: 'Chains shall He break, for the slave is our brother,',
+        text: 'Long lay the world in sin and error pining,',
         sub: ''
       },
       {
         type: 'solo',
         part: 'both',
         time: 158.5,
-        text: 'And in His name all oppression shall cease.',
+        text: '\'Til He appeared and the soul felt its worth.',
         sub: ''
       },
       {
         type: 'solo',
         part: 'both',
         time: 168.5,
-        text: 'Sweet hymns of joy in grateful chorus raise we,',
+        text: 'A thrill of hope, the weary world rejoices,',
         sub: ''
       },
       {
         type: 'solo',
         part: 'both',
         time: 177.5,
-        text: 'Let all within us praise His holy name.',
+        text: 'For yonder breaks a new and glorious morn!',
         sub: ''
       },
       // ==================== CLIMAX (3:07.5 ~ 4:35.0) ====================
@@ -443,14 +443,14 @@ export const DEFAULT_SONGS = [
         section: '클라이맥스',
         part: 'both',
         time: 187.5,
-        text: 'Christ is the Lord!',
+        text: 'Fall on your knees!',
         sub: ''
       },
       {
         type: 'solo',
         part: 'both',
         time: 195.5,
-        text: 'That ever, ever praise we!',
+        text: 'O hear the angel voices!',
         sub: ''
       },
       {

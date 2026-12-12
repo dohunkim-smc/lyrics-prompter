@@ -1,6 +1,6 @@
 import { DEFAULT_SONGS } from './songs.js';
 
-const STORAGE_KEY = 'duet_prompter_songs_v7';
+const STORAGE_KEY = 'duet_prompter_songs_v9';
 const PREFS_KEY = 'duet_prompter_prefs_v1';
 
 // ==================== STATE ====================
@@ -322,9 +322,7 @@ function renderLyrics() {
       const showSplitLabels = idx === 0 || Boolean(line.section) || song.lines[idx - 1]?.type !== 'split';
       html.push(`
         <article class="lyric-card part-split" data-index="${idx}">
-          <div class="lyric-meta">
-            <span class="time-tag">${timeLabel}</span>
-          </div>
+          <span class="time-tag">${timeLabel}</span>
           <div class="split-grid">
             <div class="split-col col-a">
               ${showSplitLabels ? `<div class="split-col-label">${escapeHtml(partA)}</div>` : ''}
@@ -344,9 +342,7 @@ function renderLyrics() {
     } else if (line.type === 'cue') {
       html.push(`
         <article class="lyric-card part-cue" data-index="${idx}">
-          <div class="lyric-meta">
-            <span class="time-tag">${timeLabel}</span>
-          </div>
+          <span class="time-tag">${timeLabel}</span>
           <div class="lyric-main">${escapeHtml(line.text)}</div>
           ${line.sub ? `<div class="lyric-sub">${escapeHtml(line.sub)}</div>` : ''}
           <div class="line-progress"></div>
@@ -360,10 +356,8 @@ function renderLyrics() {
         idx === 0 || Boolean(line.section) || prevLine?.type !== 'solo' || prevLine?.part !== line.part;
       html.push(`
         <article class="lyric-card part-${partKey}" data-index="${idx}">
-          <div class="lyric-meta">
-            ${showSingerLabel ? `<span class="part-badge ${partKey}">${escapeHtml(partLabel)}</span>` : ''}
-            <span class="time-tag">${timeLabel}</span>
-          </div>
+          <span class="time-tag">${timeLabel}</span>
+          ${showSingerLabel ? `<div class="lyric-meta"><span class="part-badge ${partKey}">${escapeHtml(partLabel)}</span></div>` : ''}
           <div class="lyric-main">${escapeHtml(line.text)}</div>
           ${line.sub ? `<div class="lyric-sub">${escapeHtml(line.sub)}</div>` : ''}
           <div class="line-progress"></div>
@@ -402,6 +396,20 @@ function findLineIndexForTime(song, t) {
     }
   }
   return active;
+}
+
+function scrollCardIntoStage(card, instant = false) {
+  if (!card || !els.stage) return;
+  const stageRect = els.stage.getBoundingClientRect();
+  const cardRect = card.getBoundingClientRect();
+  // Position active line slightly above vertical center (38%) so upcoming lines remain clearly visible below
+  const targetCenterY = els.stage.clientHeight * 0.38;
+  const cardCenterY = cardRect.top - stageRect.top + cardRect.height / 2;
+  const targetScrollTop = Math.max(0, els.stage.scrollTop + (cardCenterY - targetCenterY));
+  els.stage.scrollTo({
+    top: targetScrollTop,
+    behavior: instant ? 'instant' : 'smooth'
+  });
 }
 
 function updateActiveLine(forceScroll = false) {
@@ -459,13 +467,10 @@ function updateActiveLine(forceScroll = false) {
       pill.classList.toggle('active', Number(pill.dataset.lineIndex) === currentSectionIdx);
     });
 
-    // Smooth center scroll active line
+    // Smooth scroll active line into upper-middle focal zone so next lines stay visible
     const activeCard = cards[newIdx];
     if (activeCard && !state.syncMode) {
-      activeCard.scrollIntoView({
-        behavior: forceScroll ? 'auto' : 'smooth',
-        block: 'center'
-      });
+      scrollCardIntoStage(activeCard, forceScroll);
     }
   }
 
@@ -905,7 +910,7 @@ function highlightSyncTarget() {
   });
   const target = cards[state.syncIndex];
   if (target) {
-    target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    scrollCardIntoStage(target, false);
   }
 }
 
